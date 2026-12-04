@@ -1,4 +1,4 @@
-# Hi, I'm Samin Sami
+# Samin Sami
 <p align="center">
   <h1 align="center">👋 Hi, I'm Samin Yasar Al Sami</h1>
   <h3 align="center">Full-Stack Developer, Systems & AI Engineer · Founder @ WeDevelop</h3>
