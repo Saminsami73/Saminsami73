@@ -41,8 +41,6 @@ I work across the stack from bare-metal x86 operating systems to production SaaS
 | AI Engineering Intern — FlyRank AI | 2026 | [LinkedIn employment record](https://linkedin.com/in/samin-sami134569) |
 | B.Sc. Computer Science & Engineering — DIU | Present | University enrollment |
 
-> **Career start verification:** The 2018 date is not self-attested. It comes from GitHub's public record: the creation timestamp of `Saminsami73.github.io` (Oct 26, 2018) and the account creation date visible on the profile. Anyone can verify this directly at [github.com/Saminsami73](https://github.com/Saminsami73).
-
 ---
 
 ## Technical Skills
