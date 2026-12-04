@@ -185,11 +185,6 @@ Fluid motion interface featuring 120Hz spring physics and dynamic island transit
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Saminsami73&show_icons=true&theme=tokyonight&count_private=true" alt="Samin's GitHub stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Saminsami73&layout=compact&theme=tokyonight" alt="Top languages"/>
-</p>
-
-<p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Saminsami73&theme=tokyonight" alt="GitHub Streak"/>
 </p>
 
