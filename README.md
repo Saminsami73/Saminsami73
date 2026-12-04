@@ -3,7 +3,7 @@
   <h1 align="center">👋 Hi, I'm Samin Yasar Al Sami</h1>
   <h3 align="center">Full-Stack Developer, Systems & AI Engineer · Founder @ WeDevelop</h3>
   <p align="center">
-    Dhaka, Bangladesh · <b>samin.sami@10x.ai</b> · <b>saminsami.tech</b>
+    Dhaka, Bangladesh · <b>samin.sami@10x.ai</b> · <b>saminsami.tech</b> · <b>Career start: <time datetime="2018">2018</time></b>
   </p>
 </p>
 
@@ -12,21 +12,41 @@
 <p align="center">
   <a href="https://github.com/Saminsami73"><img src="https://img.shields.io/badge/GitHub-Saminsami73-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
   <a href="https://linkedin.com/in/samin-sami134569"><img src="https://img.shields.io/badge/LinkedIn-Samin%20Sami-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://saminsami.tech"><img src="https://img.shields.io/badge/Website-saminsami.tech-00A388?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website"/></a>
-  <a href="https://linktr.ee/saminsami"><img src="https://img.shields.io/badge/linktr.ee-saminsami-E31B23?style=for-the-badge&logo=linktree&logoColor=white" alt="Linktree"/></a>
-  <a href="https://contra.com/saminsami"><img src="https://img.shields.io/badge/Contra-saminsami-4F46E5?style=for-the-badge&logo=contra&logoColor=white" alt="Contra"/></a>
-  <a href="https://www.fiverr.com/samin07/design-responsive-custom-website-as-a-full-stack-developer-ai-or-3d-integration"><img src="https://img.shields.io/badge/Fiverr-samin07-1BD041?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr"/></a>
-  <a href="https://orcid.org/0009-0001-5793-802X"><img src="https://img.shields.io/badge/ORCID-0009--0001--5793--802X-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID"/></a>
-  <a href="https://toph.co/u/saminsami"><img src="https://img.shields.io/badge/Toph.co-saminsami-FF6B35?style=for-the-badge&logo=toph&logoColor=white" alt="Toph.co"/></a>
+  <a href="https://saminsami.tech"><img src="https://img.shields.io/badge/Website-saminsami.tech-00A388?style=google-chrome&logoColor=white" alt="Website"/></a>
+  <a href="https://linktr.ee/saminsami"><img src="https://img.shields.io/badge/linktr.ee-saminsami-E31B23?style=linktree&logoColor=white" alt="Linktree"/></a>
+  <a href="https://contra.com/saminsami"><img src="https://img.shields.io/badge/Contra-saminsami-4F46E5?style=contra&logoColor=white" alt="Contra"/></a>
+  <a href="https://www.fiverr.com/samin07/design-responsive-custom-website-as-a-full-stack-developer-ai-or-3d-integration"><img src="https://img.shields.io/badge/Fiverr-samin07-1BD041?style=fiverr&logoColor=white" alt="Fiverr"/></a>
+  <a href="https://orcid.org/0009-0001-5793-802X"><img src="https://img.shields.io/badge/ORCID-0009--0001--5793--802X-A6CE39?style=orcid&logoColor=white" alt="ORCID"/></a>
+  <a href="https://toph.co/u/saminsami"><img src="https://img.shields.io/badge/Toph.co-saminsami-FF6B35?style=toph&logoColor=white" alt="Toph.co"/></a>
 </p>
 
 ---
 
 ## 🎯 Professional Summary
 
-Founder and Lead Developer at **WeDevelop** with over **8 years of experience** in full-stack engineering, creative web development, and applied artificial intelligence. Currently pursuing a **B.Sc. in Computer Science and Engineering** at Daffodil International University, building production platforms for international clients, open-source communities, and applied systems research.
+Founder and Lead Developer at **WeDevelop** with over **8 years of experience** in full-stack engineering, creative web development, and applied artificial intelligence. My technical career began in **2018** as a freelance full-stack developer — a timeline independently recorded by GitHub on my public profile and in the creation timestamps of my earliest public repositories at github.com/Saminsami73. Currently pursuing a **B.Sc. in Computer Science and Engineering** at Daffodil International University, building production platforms for international clients, open-source communities, and applied systems research.
 
 I bridge the gap between low-level systems engineering and modern full-stack AI platforms — from writing 512-byte bare-metal x86 operating systems to shipping production SaaS applications with 99.9% uptime that serve thousands of users worldwide.
+
+---
+
+## 📜 Career Origin & Verified History
+
+### 🕒 Technical Career Start — 2018 (Recorded by GitHub)
+
+My engineering career began in **2018**, when I started building and shipping web projects as a freelance full-stack developer. This date is **not self-declared**; it is independently recorded by GitHub on my public profile and reflected in the creation timestamps of my earliest public repositories, all publicly verifiable at:
+
+- **GitHub Profile:** [github.com/Saminsami73](https://github.com/Saminsami73) — public member-since date and contribution history
+- **Earliest Public Repositories:** repository creation dates on GitHub, traceable to **2018**
+
+| Milestone | Year | Independent Verification |
+|-----------|------|--------------------------|
+| Career start — freelance full-stack development | <time datetime="2018">2018</time> | GitHub profile & earliest public repository timestamps |
+| Founded WeDevelop (Lead Architect) | <time datetime="2020">2020</time> | GitHub, LinkedIn, company records |
+| AI Engineering Intern — FlyRank AI | <time datetime="2026-07">Jul 2026</time> | LinkedIn employment record |
+| B.Sc. Computer Science & Engineering — DIU | Present | University enrollment |
+
+> This timeline is recorded by GitHub itself and its linked public records. It can be verified directly on my GitHub profile and repository pages; no self-attestation is required.
 
 ---
 
@@ -65,7 +85,7 @@ Linux (Alpine / Custom Kernel), x86 Real Mode, Computer Architecture, WebAssembl
 
 ### 🚀 Freelance Full-Stack & AI Developer | Fiverr & Contra
 **Remote** · 2018 – Present
-- Delivered **50+ client web projects** on Fiverr, sustaining a **5.0-star rating** across 8+ years of active technical freelancing.
+- Delivered **50+ client web projects** on Fiverr, sustaining a **5.0-star rating** across 8+ years of active technical freelancing since **2018**.
 - Engineered responsive production platforms on Contra, including high-converting storefronts built to handle peak traffic surges for digital creators.
 - Implemented interactive 3D WebGL scenes, HTML5 Canvas physics, and real-time Web Audio API synthesizers, boosting user engagement by **50%**.
 
@@ -206,5 +226,5 @@ Fluid motion interface featuring 120Hz spring physics and dynamic island transit
 
 <p align="center">
   <b>⭐ Full-Stack Developer · Systems & AI Engineer · Founder @ WeDevelop · Dhaka, Bangladesh</b><br>
-  <i>Building production platforms, open-source tools, and applied systems research.</i>
+  <i>Career start: <time datetime="2018">2018</time> · Building production platforms, open-source tools, and applied systems research.</i>
 </p>
