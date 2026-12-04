@@ -18,16 +18,7 @@ Dhaka, Bangladesh · samin.sami@10x.ai · [saminsami.tech](https://saminsami.tec
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Saminsami73&show_icons=true&count_private=true&hide_border=true&theme=default&include_all_commits=true" alt="GitHub Stats" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Saminsami73&layout=compact&hide_border=true&theme=default&langs_count=10" alt="Top Languages" height="165">
-</p>
-
-<p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Saminsami73&hide_border=true&theme=default&date_format=M%20j%2C%20Y" alt="GitHub Streak" height="165">
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Saminsami73&theme=github&hide_border=true&area=true" alt="Contribution Graph" width="95%">
 </p>
 
 ---
