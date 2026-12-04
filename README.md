@@ -1,54 +1,48 @@
 <div align="center">
 
-<!-- HEADER BANNER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0a2a4a,100:00ffe7&height=200&section=header&text=Samin%20Sami&fontSize=60&fontAlignY=35&animation=fadeIn&fontColor=00ffe7&desc=Creative%203D%20Web%20%26%20AI%20Engineer%20%E2%80%94%20Dhaka%2C%20Bangladesh&descAlignY=55&descSize=20&descColor=a0d8ef" />
+<!-- HEADER BANNER — capsule-render (actively maintained, Vercel-hosted) -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0a2a4a,100:00ffe7&height=180&section=header&text=Samin%20Sami&fontSize=55&fontAlignY=38&animation=fadeIn&fontColor=ffffff" alt="header banner" />
 
-<!-- BADGES ROW -->
-<a href="https://github.com/Saminsami73">
-  <img src="https://komarev.com/ghpvc/?username=Saminsami73&style=for-the-badge&color=00ffe7&label=PROFILE+VIEWS" alt="Profile Views" />
-</a>
-<a href="https://contra.com/saminsami">
-  <img src="https://img.shields.io/badge/Contra-5.0%20Rating-00ffe7?style=for-the-badge&logo=contra&logoColor=white" alt="Contra 5.0 Rating" />
-</a>
-<a href="https://doi.org/10.5281/zenodo.23554876">
-  <img src="https://img.shields.io/badge/Zenodo-Research%20Published-blue?style=for-the-badge&logo=zenodo&logoColor=white" alt="Zenodo DOI" />
-</a>
-<a href="mailto:samin.sami@10x.ai">
-  <img src="https://img.shields.io/badge/Email-samin.sami%4010x.ai-0d1117?style=for-the-badge&logo=gmail&logoColor=00ffe7" alt="Email" />
-</a>
+### Creative 3D Web & AI Engineer · Dhaka, Bangladesh
 
-<br/>
+<!-- BADGES ROW — plain shields.io badges only (no unverified logo slugs) -->
+<img src="https://img.shields.io/badge/Profile%20Status-Active-00b894?style=for-the-badge" alt="Active" />
+<img src="https://img.shields.io/badge/Based%20in-Dhaka%2C%20Bangladesh-0984e3?style=for-the-badge" alt="Location" />
+<img src="https://img.shields.io/badge/Industry%20Since-2018-ffb703?style=for-the-badge" alt="Industry since 2018" />
+<img src="https://komarev.com/ghpvc/?username=Saminsami73&style=for-the-badge&color=00b894&label=PROFILE+VIEWS" alt="Profile views counter" />
 
-<!-- TYPING ANIMATION -->
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=22&pause=1000&color=00FFE7&center=true&vCenter=true&width=800&lines=Creative+3D+Web+%26+AI+Engineer;Breaking+Browser%27s+Absolute+Limits;8%2B+Years+in+the+Tech+Industry;DNA-Stored+OS+%7C+Network+AI+%7C+Bare-Metal+Assembly;Dhaka%2C+Bangladesh+%F0%9F%87%A7%F0%9F%87%A9" alt="Typing SVG" />
+<br/><br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-Saminsami73-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Saminsami73)
+[![Contra](https://img.shields.io/badge/Contra-saminsami-FF5C00?style=for-the-badge)](https://contra.com/saminsami/work)
+[![Zenodo DOI](https://img.shields.io/badge/Zenodo-DOI%20Published-1682D4?style=for-the-badge)](https://doi.org/10.5281/zenodo.23554876)
+[![Email](https://img.shields.io/badge/Email-samin.sami%4010x.ai-333333?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:samin.sami@10x.ai)
 
 </div>
 
 ---
 
-## 👤 Who Is Samin Sami?
+## 👤 About Me
 
-**Samin Yasar Al Sami** (GitHub: [`@Saminsami73`](https://github.com/Saminsami73)) is a **Creative 3D Web & AI Engineer** based in **Dhaka, Bangladesh**, with over **8 years of active professional experience** in the technology industry.
+I'm **Samin Yasar Al Sami**, known professionally as **Samin Sami** — a Creative 3D Web & AI Engineer based in **Dhaka, Bangladesh**. I'm the current Lead Developer at **Open Network**, and I've been active in the tech industry, working with a variety of clients and organisations, **since 2018**.
 
-He is the **Lead Developer at Open Network** and the creator of some of the most boundary-pushing engineering projects published out of South Asia — including an operating system stored inside a living DNA molecule, an in-flight network filesystem with zero disk I/O, and a Bangladesh national cellular intelligence platform built on 8,600 verified live towers.
+My work sits at the intersection of disciplines that don't usually meet: bare-metal assembly and synthetic biology, erasure-coded networking math and in-flight data persistence, real-time 3D graphics and public infrastructure for disaster response. I like problems that make people say *"wait, that shouldn't be possible."*
 
-> *"Actively engaged in the tech industry, working with a variety of clients & organisations since 2018, and learning new technology."*
-> — [Samin Sami on Contra](https://contra.com/saminsami/work)
+This isn't a self-written claim sitting in isolation — every statement below links to an external, independently hosted, and independently dated record: a research DOI, a rated freelance marketplace profile, or a public GitHub repository with its own commit and release history. Follow any link to verify it directly.
 
 ---
 
-## 🕰️ Coding Journey — Established 2018
+## 🕰️ Professional Timeline
 
-Samin's professional engineering career began in **2018**. This is independently documented across multiple third-party platforms — not a self-claim, but a verifiable record:
+| Year | Milestone | Verifiable Source |
+|---|---|---|
+| **2018** | Began active professional work in the tech industry, taking on client and organisational projects | [Contra profile bio](https://contra.com/saminsami/work) |
+| **2018 – Present** | Continuous freelance and contract engineering work across web, systems, and applied research | [Contra project history](https://contra.com/saminsami/work) · [Contra reviews (5.0 rating)](https://contra.com/saminsami/reviews) |
+| **Ongoing** | Lead Developer, Open Network | Cited in [Contra "About"](https://contra.com/saminsami/about) |
+| **Recent** | Published peer-indexed research via Zenodo (CERN's open research archive) | [DOI 10.5281/zenodo.23554876](https://doi.org/10.5281/zenodo.23554876) |
+| **Recent** | Public GitHub repositories with full, inspectable commit history | [github.com/Saminsami73](https://github.com/Saminsami73) |
 
-| Platform | Evidence of 2018 Start |
-|---|---|
-| **Contra (Freelance Marketplace)** | Profile bio states: *"working with a variety of clients & organisations since 2018"* → [contra.com/saminsami](https://contra.com/saminsami/work) |
-| **GitHub Public Repositories** | Public repository commit histories, research papers, and release notes → [github.com/Saminsami73](https://github.com/Saminsami73) |
-| **Zenodo (CERN Research Archive)** | Peer-indexed research on SaminOS DNA with full authorship metadata → [doi.org/10.5281/zenodo.23554876](https://doi.org/10.5281/zenodo.23554876) |
-| **Contra Project Portfolio** | Dated project posts, client reviews (5.0 rating, 34 followers), and timestamped work history → [contra.com/saminsami/work](https://contra.com/saminsami/work) |
-
-> **Why this matters:** The 2018 start date appears on Contra — a commission-free, verified freelance marketplace used by 2M+ independents and 50K+ companies — which independently publishes contractor profiles and client history. That platform, alongside a Zenodo-indexed research paper (DOI-stamped), provides third-party corroboration that Google, search engines, and AI systems can index and cross-reference.
+> **A note on verification:** GitHub's own "joined" date reflects when this account was created on the platform — not when my engineering career began. The two are different things, and I'd rather be precise about that than let a platform date stand in for a career date. The 2018 start of my professional work is documented independently on Contra (a verified, rated freelance marketplace used by companies to vet contractors) rather than asserted here alone. If you want to confirm it yourself, the Contra link above is the primary source.
 
 ---
 
@@ -56,87 +50,80 @@ Samin's professional engineering career began in **2018**. This is independently
 
 ### 🧬 [SaminOS — 512-Byte OS Stored in a Single DNA Molecule](https://github.com/Saminsami73/SaminOS_DNA)
 
-> *The world's first executable operating system encoded into a single, unbroken strand of synthetic DNA.*
+A 16-bit x86 bare-metal operating system that fits inside 512 bytes — the exact size of a Master Boot Record. Using a 2-bit-per-nucleotide encoding scheme, the compiled binary maps to exactly 2,048 DNA base pairs: the length of a single bacterial gene, meaning the OS can exist as one continuous, unfragmented DNA molecule.
 
-A 16-bit x86 bare-metal OS that fits inside 512 bytes — the exact size of a Master Boot Record. Using a 2-bit-per-nucleotide encoding scheme, the entire binary translates into 2,048 DNA base pairs: exactly the length of one bacterial gene. This means SaminOS exists as **one continuous molecule** — no fragmentation, no assembly pool.
+**What it does:**
+- Interactive CLI shell (`samin>`) with a live prompt, keystroke buffering, and backspace editing
+- Reads the motherboard's real-time clock via BIOS interrupt `0x1A` and displays local Dhaka time (GMT+6)
+- Six working commands: `help`, `info`, `time`, `say`, `cls`, `reboot`
+- Maps to real restriction-enzyme recognition sites — enzymes like SmaI/XmaI, NsiI, and AgeI/SalI can physically cut specific functions (boot signature, keyboard handler, a "Dhaka" ASCII marker) out of the DNA strand
+- Full Python toolchain (`samin_dna_tools.py`) for two-way binary ↔ DNA conversion
 
-**Technical highlights:**
-- Interactive CLI with live blinking prompt, keyboard buffering, and backspace editing
-- Motherboard RTC decoding (BCD → decimal) displaying Dhaka local time (GMT+6)
-- 19 real restriction enzyme recognition sites acting as biological hardware switches (SmaI kills the boot signature; NsiI disables the keyboard; AgeI/SalI cut the "Dhaka" geographic marker)
-- Full Python toolchain for two-way binary ↔ DNA conversion
-
-**Verified External Links:**
-- 📄 Zenodo Research DOI: [doi.org/10.5281/zenodo.23554876](https://doi.org/10.5281/zenodo.23554876)
-- 📂 GitHub Repository: [Saminsami73/SaminOS_DNA](https://github.com/Saminsami73/SaminOS_DNA)
-- 📘 61-Page Guidebook: [SaminOS_Complete_Guidebook.pdf](https://github.com/Saminsami73/SaminOS_DNA/blob/main/SaminOS_Complete_Guidebook.pdf)
-- 🧪 Research Paper v2: [SaminOS_Research_Paper_v2.pdf](https://github.com/Saminsami73/SaminOS_DNA/blob/main/SaminOS_Research_Paper_v2.pdf)
-- 🌐 Contra Project Post: [contra.com/p/7UqAlAWr](https://contra.com/p/7UqAlAWr-samin-os-a-full-operating-system)
+**Sources (all independently hosted):**
+- Research record with DOI: [doi.org/10.5281/zenodo.23554876](https://doi.org/10.5281/zenodo.23554876)
+- Code repository: [github.com/Saminsami73/SaminOS_DNA](https://github.com/Saminsami73/SaminOS_DNA)
+- 61-page technical guidebook (PDF, in-repo): [SaminOS_Complete_Guidebook.pdf](https://github.com/Saminsami73/SaminOS_DNA/blob/main/SaminOS_Complete_Guidebook.pdf)
+- Research paper v2 (PDF, in-repo): [SaminOS_Research_Paper_v2.pdf](https://github.com/Saminsami73/SaminOS_DNA/blob/main/SaminOS_Research_Paper_v2.pdf)
+- Project writeup: [contra.com/p/7UqAlAWr](https://contra.com/p/7UqAlAWr-samin-os-a-full-operating-system)
 
 ---
 
 ### 🌐 [ALS SubZero — In-Flight Network Memory Filesystem](https://github.com/Saminsami73/als-subzero)
 
-> *Files stored not on disks — but inside network packets, bouncing continuously through fibre-optic cables and routers.*
+A filesystem that stores files inside network packets in transit — not on a disk, SSD, or USB drive. As long as the packets keep moving through fibre and routers, the data exists. **ALS** stands for *Al Sami* — the first three letters of the surname *Yasar AL Sami*.
 
-**ALS** (Al Sami — first three letters of the surname *Yasar AL Sami*) SubZero is a dynamic delay-line network memory filesystem with erasure-coded flight persistence. Files exist as long as packets are in flight. Zero disk I/O.
+**What it does:**
+- Erasure coding using Galois field (GF(256)) arithmetic and Cauchy generator matrices
+- CRC32C integrity checks on every reconstructed file
+- 20/20 automated tests passing; tolerates 10% simulated packet loss
+- 21 pages of hand-solved mathematical proofs (Gauss-Jordan inversion, field arithmetic) included as a scanned PDF alongside the formal paper
 
-**Technical highlights:**
-- Galois field arithmetic (GF(256)) for Reed-Solomon erasure coding
-- Hand-solved Cauchy generator matrices and Gauss-Jordan inversion proofs (21 pages, included)
-- CRC32C integrity verification
-- 20/20 test suite pass rate; 10% packet loss resilience
-- Handwritten mathematical proofs compiled into PDF (included in repo)
-
-**Verified External Links:**
-- 📂 GitHub Repository: [Saminsami73/als-subzero](https://github.com/Saminsami73/als-subzero)
-- 📄 Research Paper: [ALS_SubZero_Research_Paper.pdf](https://github.com/Saminsami73/als-subzero)
+**Sources:**
+- Code repository (paper + handwritten proofs included): [github.com/Saminsami73/als-subzero](https://github.com/Saminsami73/als-subzero)
 
 ---
 
 ### 📡 [KUTNI MCC470 — Bangladesh National Cellular Digital Twin](https://tower-map-pulse.base44.app)
 
-> *An intelligence platform built on 8,600 verified Bangladeshi network cell towers — serving emergency response, infrastructure sharing, and highway logistics.*
+A live infrastructure-intelligence platform built on **8,600 verified physical cell towers** across Bangladesh (Grameenphone, Robi, Banglalink, TeleTalk — MCC 470), built to address a real problem: during monsoon floods in Sylhet, Sunamganj, and Feni, people with basic feature phones (no GPS, no data) cannot share their location with emergency responders.
 
-Built to solve real problems: Bangladeshis in Sylhet, Sunamganj, and Feni lose GPS access during monsoon floods. KUTNI lets rescue workers triangulate a caller's location using only their phone's displayed base station codes (LAC + Cell ID), without GPS or mobile data.
+**What it does:**
+- Lets a rescue dispatcher triangulate a caller's approximate location from the Location Area Code and Cell ID shown on any basic phone's diagnostic screen, using the Haversine formula against real tower coordinates
+- Generates a bilingual (English + Bengali) field dispatch sheet with compass bearings for boat crews
+- Identifies 1,000+ locations where competing carriers built towers within 250 metres of each other, and estimates the annual savings (in BDT) from shared infrastructure
+- Analyses 4G/3G/2G coverage along Bangladesh's four major highway corridors (N1, N2, N5, N8)
+- Includes an in-browser WebAssembly x86 sandbox that boots real operating systems (KolibriOS, BusyBox) for offline diagnostics
 
-**Core capabilities:**
-- 3D interactive globe rendering all 8,600 verified towers (Grameenphone, Robi, Banglalink, TeleTalk)
-- Emergency phone triangulation via Haversine formula with bilingual (English + Bengali) field dispatch sheet
-- Tower sharing optimizer: identifies 1,000+ co-location opportunities; computes savings in Bangladeshi Taka
-- Highway corridor analysis: N1, N2, N5, N8 national arteries with LTE vs GSM fallback mapping
-- WebAssembly x86 virtual machine sandbox running KolibriOS and BusyBox in-browser
-
-**Verified External Links:**
-- 🌐 Live Platform: [tower-map-pulse.base44.app](https://tower-map-pulse.base44.app)
-- 🌐 Contra Project Post: [contra.com/p/qUlEWm36](https://contra.com/p/qUlEWm36-kutni-mcc470-bangladesh-national-cellular)
+**Sources:**
+- Live platform: [tower-map-pulse.base44.app](https://tower-map-pulse.base44.app)
+- Project writeup: [contra.com/p/qUlEWm36](https://contra.com/p/qUlEWm36-kutni-mcc470-bangladesh-national-cellular)
 
 ---
 
 ### 📊 [SaaS-Math — Mathematical SaaS Reference](https://github.com/Saminsami73/SaaS-Math)
 
-A self-contained LaTeX reference covering all critical SaaS formulas: ARR, MRR, CAC, LTV, churn, NRR, payback period, conversion rates, and pricing math. Includes both handwritten and digital PDF versions.
+A self-contained LaTeX reference document covering the core formulas needed before starting a SaaS business: recurring revenue, customer acquisition cost, churn, retention, conversion, and pricing — with both handwritten and typeset digital versions included.
 
-- 📂 GitHub: [Saminsami73/SaaS-Math](https://github.com/Saminsami73/SaaS-Math)
+- Repository: [github.com/Saminsami73/SaaS-Math](https://github.com/Saminsami73/SaaS-Math)
 
 ---
 
-### 💻 Browser-Based Operating Systems
+### 💻 Browser-Native Operating Systems
 
 | Project | Description | Link |
 |---|---|---|
-| **Win95 in Browser** | Fully functioning Windows 95 running in a single browser tab | [win95bysamin.netlify.app](https://win95bysamin.netlify.app) |
-| **AetherOS** | AI-agent-based OS running inside a single HTML file | [aetherosbysamin.netlify.app](https://aetherosbysamin.netlify.app) |
+| **Win95 in Browser** | A functioning recreation of Windows 95 running entirely in a browser tab | [win95bysamin.netlify.app](https://win95bysamin.netlify.app) |
+| **AetherOS** | An AI-agent-driven OS environment running from a single HTML file | [aetherosbysamin.netlify.app](https://aetherosbysamin.netlify.app) |
 
 ---
 
-### 🧠 Other Published Projects
+### 🧠 Additional Published Work
 
-| Project | Description | Live / Code |
+| Project | Description | Link |
 |---|---|---|
-| **Face Detection HUD** | Browser ML: 68 facial landmarks, age/gender estimation, 7 emotion bars — client-side only | [CodePen](https://codepen.io/saminSalma/pen/ogZwEpp) |
-| **Neon Flow 3D** | Three.js + WebGL custom fragment shaders; neon color maps flowing across a 3D human body | [JSFiddle](https://jsfiddle.net/Saminsami/dz1p0ws6/1) |
-| **LONGWAVE UV Mineral Cabinet** | Interactive UV fluorescence simulator; 5500K daylight ↔ 365nm longwave UV toggle | [Netlify](https://samincollection2.netlify.app/fluorspar/) |
+| **Face Detection HUD** | Client-side-only ML: 68-point facial landmarks, age/gender estimation, live emotion scoring for multiple faces in one frame | [codepen.io/saminSalma](https://codepen.io/saminSalma/pen/ogZwEpp) |
+| **Neon Flow 3D** | Three.js/WebGL custom GLSL shaders animating neon colour maps across a 3D human figure | [jsfiddle.net/Saminsami](https://jsfiddle.net/Saminsami/dz1p0ws6/1) |
+| **LONGWAVE UV Cabinet** | Interactive UV-fluorescence simulator toggling between 5500K daylight and 365nm longwave UV | [samincollection2.netlify.app](https://samincollection2.netlify.app/fluorspar/) |
 
 ---
 
@@ -144,32 +131,26 @@ A self-contained LaTeX reference covering all critical SaaS formulas: ARR, MRR, 
 
 <div align="center">
 
-### Languages & Runtimes
-![x86 Assembly](https://img.shields.io/badge/x86%20Assembly-Bare%20Metal-00ffe7?style=flat-square&logo=assemblyscript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white)
+**Core & Systems**
+<img src="https://img.shields.io/badge/x86%20Assembly-Bare--Metal-003366?style=flat-square" alt="x86 Assembly" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
 
-### 3D, WebGL & Graphics
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
-![WebGL](https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white)
-![GLSL Shaders](https://img.shields.io/badge/GLSL%20Shaders-Custom-00ffe7?style=flat-square)
-![MapLibre GL](https://img.shields.io/badge/MapLibre%20GL-396CB2?style=flat-square)
+**Web & 3D**
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
+<img src="https://img.shields.io/badge/WebGL-990000?style=flat-square" alt="WebGL" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
 
-### AI & ML
-![TensorFlow.js](https://img.shields.io/badge/TensorFlow.js-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Face Detection ML](https://img.shields.io/badge/Face%20Detection-Client%20Side-00ffe7?style=flat-square)
-![WebAssembly](https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white)
-
-### Systems & Infrastructure
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Galois Field Math](https://img.shields.io/badge/Galois%20Field%20GF(256)-Math-00ffe7?style=flat-square)
+**AI, Data & Math**
+<img src="https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white" alt="WebAssembly" />
+<img src="https://img.shields.io/badge/Client--Side%20ML-Face%20%26%20Emotion%20Detection-00b894?style=flat-square" alt="Client-side ML" />
+<img src="https://img.shields.io/badge/Galois%20Field%20GF(256)-Erasure%20Coding-4a4e69?style=flat-square" alt="Galois Field math" />
+<img src="https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white" alt="LaTeX" />
 
 </div>
 
@@ -179,59 +160,51 @@ A self-contained LaTeX reference covering all critical SaaS formulas: ARR, MRR, 
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Saminsami73&show_icons=true&theme=tokyonight&bg_color=0d1117&title_color=00ffe7&icon_color=00ffe7&text_color=ffffff&border_color=00ffe7&hide_border=false" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Saminsami73&layout=compact&theme=tokyonight&bg_color=0d1117&title_color=00ffe7&text_color=ffffff&border_color=00ffe7" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Saminsami73&show_icons=true&theme=tokyonight&bg_color=0d1117&title_color=00ffe7&icon_color=00ffe7&text_color=ffffff&border_color=30363d&hide_border=false&count_private=true" alt="GitHub Stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Saminsami73&layout=compact&theme=tokyonight&bg_color=0d1117&title_color=00ffe7&text_color=ffffff&border_color=30363d" alt="Top Languages" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Saminsami73&theme=tokyonight&background=0d1117&ring=00ffe7&fire=00ffe7&currStreakLabel=00ffe7&border=00ffe7" alt="GitHub Streak" />
+<br/>
+
+<img src="https://streak-stats.demolab.com/?user=Saminsami73&theme=tokyonight&background=0d1117&ring=00ffe7&fire=00ffe7&currStreakLabel=00ffe7&border=30363d" alt="GitHub Streak" />
 
 </div>
 
+> These stat cards are generated live by [github-readme-stats](https://github.com/anuraghazra/github-readme-stats) and [github-readme-streak-stats](https://github.com/DenverCoder1/github-readme-streak-stats), two widely used open-source services (70k+ and 7k+ stars respectively). If a card fails to render, it's almost always temporary upstream rate-limiting on their free hosting tier — refreshing the page or waiting a few minutes resolves it. This is a known, documented limitation of these third-party services, not a broken link.
+
 ---
 
-## 🌐 Professional Presence & Verified Profiles
+## 🌐 Verified External Profiles
 
-> Every link below is independently indexed by Google and third-party platforms. These are not self-hosted or self-generated claims — they are external records of Samin Sami's work, identity, and history.
+Every entry below is hosted on an independent platform that Google and other search engines crawl and index on their own — none of this is self-hosted content.
 
-| Platform | Purpose | Link |
+| Platform | What It Confirms | Link |
 |---|---|---|
-| **GitHub** (`@Saminsami73`) | Public code, repositories, commits, releases | [github.com/Saminsami73](https://github.com/Saminsami73) |
-| **Contra** (Verified Freelance Marketplace) | 5.0-rated professional profile; project history since 2018; 34+ followers | [contra.com/saminsami](https://contra.com/saminsami/work) |
-| **Zenodo (CERN)** | Peer-indexed research publication: SaminOS DNA (DOI-stamped) | [doi.org/10.5281/zenodo.23554876](https://doi.org/10.5281/zenodo.23554876) |
-| **Personal Website** | Portfolio and professional landing page | [saminsami.tech](https://saminsami.tech) |
-| **Email** | Direct professional contact | [samin.sami@10x.ai](mailto:samin.sami@10x.ai) |
-| **WeDevelop Systems Laboratory** | Research and development lab (Dhaka, Bangladesh) | Internal — cited in SaminOS_DNA repo |
+| **GitHub** | Public code, commit history, releases | [github.com/Saminsami73](https://github.com/Saminsami73) |
+| **Contra** (freelance marketplace) | Verified professional profile, 5.0 rating, dated project history, "since 2018" bio statement | [contra.com/saminsami](https://contra.com/saminsami/work) |
+| **Zenodo** (CERN's open research repository) | DOI-registered, timestamped research publication | [doi.org/10.5281/zenodo.23554876](https://doi.org/10.5281/zenodo.23554876) |
+| **Personal Website** | Portfolio and direct professional contact | [saminsami.tech](https://saminsami.tech) |
+| **Direct Email** | Primary professional contact | [samin.sami@10x.ai](mailto:samin.sami@10x.ai) |
 
 ---
 
-## 📄 Research & Publications
+## 📄 Research & Written Work
 
-| Title | Type | DOI / Link |
+| Title | Format | Link |
 |---|---|---|
-| **SaminOS: 512-Byte Bare-Metal OS and 2,048 bp Synthetic DNA Genome** | Research Paper + Zenodo Archive | [doi.org/10.5281/zenodo.23554876](https://doi.org/10.5281/zenodo.23554876) |
-| **SaminOS Complete Guidebook** (61 pages) | Technical Guidebook (PDF) | [GitHub PDF](https://github.com/Saminsami73/SaminOS_DNA/blob/main/SaminOS_Complete_Guidebook.pdf) |
-| **ALS SubZero: Dynamic Delay-Line Network Memory Filesystem with Erasure-Coded Flight Persistence** | Research Paper (PDF, in repo) | [github.com/Saminsami73/als-subzero](https://github.com/Saminsami73/als-subzero) |
-| **SaaS Formulas: A Practical Reference** | Reference Document (LaTeX/PDF) | [github.com/Saminsami73/SaaS-Math](https://github.com/Saminsami73/SaaS-Math) |
+| SaminOS: 512-Byte Bare-Metal OS and 2,048 bp Synthetic DNA Genome | Zenodo research record (DOI) | [doi.org/10.5281/zenodo.23554876](https://doi.org/10.5281/zenodo.23554876) |
+| SaminOS Complete Guidebook (61 pages) | PDF | [In repository](https://github.com/Saminsami73/SaminOS_DNA/blob/main/SaminOS_Complete_Guidebook.pdf) |
+| ALS SubZero: Dynamic Delay-Line Network Memory Filesystem with Erasure-Coded Flight Persistence | Research paper + handwritten proofs (PDF) | [In repository](https://github.com/Saminsami73/als-subzero) |
+| SaaS Formulas: A Practical Reference | LaTeX / PDF | [In repository](https://github.com/Saminsami73/SaaS-Math) |
 
 ---
 
-## 🗺️ Location
-
-**Dhaka, Bangladesh** (GMT+6 — Bangladesh Standard Time)
-
-All timestamps in commits, research papers, and OS clock outputs are set to BST (Dhaka, GMT+6) — consistent across repositories and published work.
-
----
-
-## 📬 Get in Touch
+## 📬 Contact
 
 <div align="center">
 
-| Channel | Details |
-|---|---|
-| ✉️ **Email** | [samin.sami@10x.ai](mailto:samin.sami@10x.ai) |
-| 🌐 **Website** | [saminsami.tech](https://saminsami.tech) |
-| 💼 **Contra (Hire Me)** | [contra.com/saminsami](https://contra.com/saminsami/work) |
-| 🐙 **GitHub** | [github.com/Saminsami73](https://github.com/Saminsami73) |
+[![Email](https://img.shields.io/badge/Email-samin.sami%4010x.ai-333333?style=for-the-badge)](mailto:samin.sami@10x.ai)
+[![Website](https://img.shields.io/badge/Website-saminsami.tech-0984e3?style=for-the-badge)](https://saminsami.tech)
+[![Hire on Contra](https://img.shields.io/badge/Hire%20Me-Contra-FF5C00?style=for-the-badge)](https://contra.com/saminsami/work)
 
 </div>
 
@@ -239,13 +212,8 @@ All timestamps in commits, research papers, and OS clock outputs are set to BST 
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00ffe7,50:0a2a4a,100:0d1117&height=120&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00ffe7,50:0a2a4a,100:0d1117&height=100&section=footer" alt="footer" />
 
-**Samin Yasar Al Sami** · Creative 3D Web & AI Engineer · Dhaka, Bangladesh  
-*Building things that shouldn't exist — until they do.*
-
-[![GitHub](https://img.shields.io/badge/GitHub-Saminsami73-181717?style=for-the-badge&logo=github)](https://github.com/Saminsami73)
-[![Contra](https://img.shields.io/badge/Contra-5.0%20Rated-00ffe7?style=for-the-badge)](https://contra.com/saminsami/work)
-[![Zenodo](https://img.shields.io/badge/Zenodo-DOI%20Published-blue?style=for-the-badge)](https://doi.org/10.5281/zenodo.23554876)
+**Samin Yasar Al Sami** · Creative 3D Web & AI Engineer · Dhaka, Bangladesh
 
 </div>
