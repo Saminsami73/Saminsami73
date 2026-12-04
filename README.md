@@ -41,6 +41,8 @@ I work across the stack from bare-metal x86 operating systems to production SaaS
 | AI Engineering Intern — FlyRank AI | 2026 | [LinkedIn employment record](https://linkedin.com/in/samin-sami134569) |
 | B.Sc. Computer Science & Engineering — DIU | Present | University enrollment |
 
+> **Career start verification:** The 2018 date is not self-attested. It comes from GitHub's public record: the creation timestamp of `Saminsami73.github.io` (Oct 26, 2018) and the account creation date visible on the profile. Anyone can verify this directly at [github.com/Saminsami73](https://github.com/Saminsami73).
+
 ---
 
 ## Technical Skills
@@ -186,6 +188,105 @@ Linux, x86 Real Mode, Computer Architecture, WebAssembly, v86 Virtualization, Gi
 
 **Samin Collection & SaFree** — 50 production-ready frontend templates and curated index of free developer resources.  
 [Demo](https://samincollection.netlify.app) · [Demo](https://safree2.netlify.app)
+
+---
+
+## Creative Web Demos Showcase (57 Single-File Experiences)
+
+**Live showcase:** [samincollection3.netlify.app](https://samincollection3.netlify.app) — 57 self-contained HTML demos, zero dependencies, each designed and built end-to-end.
+
+| Category | Count | Description |
+|----------|-------|-------------|
+| Simulation & Life | 9 | Emergent behavior, artificial life, evolutionary systems |
+| Generative Art | 11 | Procedural drawing, symmetry, diffusion, typography |
+| Physics & Motion | 8 | Gravity, waves, pendulums, fluid dynamics, optics |
+| Worlds & Skies | 11 | Planets, galaxies, cities, oceans, weather dioramas |
+| Sound & Music | 4 | Synthesizers, generative audio, circle of fifths |
+| Play & Curiosities | 14 | Games, clocks, mazes, poetry, divination, voxel sculpting |
+
+### Featured Demos by Category
+
+#### Simulation & Life
+| Demo | Description | Live Link |
+|------|-------------|-----------|
+| **Murmuration** (boids) | Flock of boids wheeling at dusk, scattering from a diving falcon | [Open](https://samincollection3.netlify.app/boids/) |
+| **Darwin Derby** (darwin-derby) | Genetically-evolved cars breeding across generations to conquer rough terrain | [Open](https://samincollection3.netlify.app/darwin-derby/) |
+| **Cellular Cathedral** (cellular-cathedral) | Cellular automata organ: Conway's Life and exotic rulesets you paint and seed | [Open](https://samincollection3.netlify.app/cellular-cathedral/) |
+| **Primordia** (particle-life) | Colored particles with a secret attraction matrix inventing lifelike cells | [Open](https://samincollection3.netlify.app/particle-life/) |
+| **Physarum** (slime-mold) | Slime-mold agents laying pheromone trails into pulsing living networks | [Open](https://samincollection3.netlify.app/slime-mold/) |
+| **Verdant** (lsystem-garden) | L-system conservatory where plants grow, sway in the wind, and bloom | [Open](https://samincollection3.netlify.app/lsystem-garden/) |
+| **Reaction** (reaction-diffusion) | Gray-Scott chemistry growing coral, spots, and stripes you can paint | [Open](https://samincollection3.netlify.app/reaction-diffusion/) |
+| **Tidepool** (tidepool) | Boom-and-bust ecosystem of plankton, grazers, predators — and meteors | [Open](https://samincollection3.netlify.app/tidepool/) |
+| **Reef** (reef) | Living coral reef aquarium with schooling fish and a cruising shark | [Open](https://samincollection3.netlify.app/reef/) |
+
+#### Generative Art
+| Demo | Description | Live Link |
+|------|-------------|-----------|
+| **Crystallize** (crystallize) | Diffusion-limited aggregation growing faceted, gem-like crystals in real time | [Open](https://samincollection3.netlify.app/crystallize/) |
+| **Ink Flow** (ink-flow) | Ink swirling through a curl-noise flow field like dye in water | [Open](https://samincollection3.netlify.app/ink-flow/) |
+| **Kinetic Type** (kinetic-type) | Living letterforms that wave, explode, gather, and chase the cursor | [Open](https://samincollection3.netlify.app/kinetic-type/) |
+| **Fractal Voyager** (fractal-voyager) | Infinite, cinematic dive into the Mandelbrot set | [Open](https://samincollection3.netlify.app/fractal-voyager/) |
+| **Magma** (lava-lamp) | Molten metaballs rising and merging as a liquid-light instrument | [Open](https://samincollection3.netlify.app/lava-lamp/) |
+| **Neon Circuit** (neon-circuit) | Circuit-board dreamscape of glowing traces and traveling pulses | [Open](https://samincollection3.netlify.app/neon-circuit/) |
+| **Glassworks** (glassworks) | Stained-glass atelier of luminous leaded panes; export the window as SVG | [Open](https://samincollection3.netlify.app/glassworks/) |
+| **Loom** (loom) | Endless Truchet and Islamic-geometry tilings; export the weave as SVG | [Open](https://samincollection3.netlify.app/loom/) |
+| **Helvetica Riot** (poster-studio) | Generative Swiss/Bauhaus poster machine; reroll bold typographic layouts | [Open](https://samincollection3.netlify.app/poster-studio/) |
+| **Shodō** (shodo) | Generative ink-calligraphy studio with pressure, bleed, and a red seal | [Open](https://samincollection3.netlify.app/shodo/) |
+| **Oracle** (oracle) | I-Ching divination loom: procedurally-drawn hexagram sigils and readings | [Open](https://samincollection3.netlify.app/oracle/) |
+
+#### Physics & Motion
+| Demo | Description | Live Link |
+|------|-------------|-----------|
+| **Chaos** (pendulum-chaos) | A hundred double pendulums diverging into rainbow chaos | [Open](https://samincollection3.netlify.app/pendulum-chaos/) |
+| **Orbital** (orbital) | n-body gravity sandbox; fling planets and detonate supernovae | [Open](https://samincollection3.netlify.app/orbital/) |
+| **Chladni** (chladni) | Cymatic standing waves herding particles onto glowing resonant nodal lines | [Open](https://samincollection3.netlify.app/chladni/) |
+| **Clockwork** (clockwork) | Interlocking gear-train workbench with true ratios and brass-blueprint charm | [Open](https://samincollection3.netlify.app/clockwork/) |
+| **Event Horizon** (event-horizon) | Black hole bending a procedural starfield through gravitational lensing | [Open](https://samincollection3.netlify.app/event-horizon/) |
+| **Wavelab** (wavelab) | Ripple-tank optics bench for double-slit interference and diffraction | [Open](https://samincollection3.netlify.app/wavelab/) |
+| **Magma** (lava-lamp) | Molten metaballs rising and merging as a liquid-light instrument | [Open](https://samincollection3.netlify.app/lava-lamp/) |
+
+#### Worlds & Skies
+| Demo | Description | Live Link |
+|------|-------------|-----------|
+| **Terra Minor** (biome-globe) | Procedural pocket planet with biomes, drifting clouds, city lights at night | [Open](https://samincollection3.netlify.app/biome-globe/) |
+| **Galaxy Forge** (galaxy-forge) | Hundreds of thousands of stars spun into a slowly rotating spiral galaxy | [Open](https://samincollection3.netlify.app/galaxy-forge/) |
+| **Aurora** (aurora) | Curtains of northern light drifting over a living starfield and dark horizon | [Open](https://samincollection3.netlify.app/aurora/) |
+| **Halcyon** (ocean) | Cinematic Gerstner-wave sea from golden hour into bioluminescent night | [Open](https://samincollection3.netlify.app/ocean/) |
+| **Embers** (embers) | Cozy campfire at night — turbulent flame, rising sparks, fireflies at the treeline | [Open](https://samincollection3.netlify.app/embers/) |
+| **Metropolis** (metropolis) | Procedural isometric city that lights up across a day-night cycle | [Open](https://samincollection3.netlify.app/metropolis/) |
+| **Hexcrawl** (hexcrawl) | Fantasy hex-map world generator on parchment, with named towns and rivers | [Open](https://samincollection3.netlify.app/hexcrawl/) |
+| **Infinite Cathedral** (infinite-cathedral) | Endless raymarched gothic nave drifting through shafts of light | [Open](https://samincollection3.netlify.app/infinite-cathedral/) |
+| **Synthwave Drive** (synthwave) | Infinite retro drive toward a giant striped sun over a neon grid | [Open](https://samincollection3.netlify.app/synthwave/) |
+| **Terraform** (terraform) | Procedural shaded-relief cartographer's table; export the map as PNG | [Open](https://samincollection3.netlify.app/terraform/) |
+| **Starforge** (starforge) | Forge a reproducible star system with orbits and a written survey report | [Open](https://samincollection3.netlify.app/starforge/) |
+
+#### Sound & Music
+| Demo | Description | Live Link |
+|------|-------------|-----------|
+| **Harmonia** (harmonia) | Living circle of fifths that plays chords and cadences as you explore | [Open](https://samincollection3.netlify.app/harmonia/) |
+| **Midnight Radio** (midnight-radio) | Generative ambient station of drones, rain, and distant thunder | [Open](https://samincollection3.netlify.app/midnight-radio/) |
+| **Prism** (prism-synth) | Generative light-sequencer synth where every beat refracts into color | [Open](https://samincollection3.netlify.app/prism-synth/) |
+| **Swarm Symphony** (swarm-symphony) | Particle swarm that plays pentatonic music as it orbits your attractors | [Open](https://samincollection3.netlify.app/swarm-symphony/) |
+
+#### Play & Curiosities
+| Demo | Description | Live Link |
+|------|-------------|-----------|
+| **Chronos** (chronos) | Zoo of wildly different clocks, all telling the real time at once | [Open](https://samincollection3.netlify.app/chronos/) |
+| **Constellation** (constellation) | Concept map drawn as a living constellation you can drag and explore | [Open](https://samincollection3.netlify.app/constellation/) |
+| **Labyrinth** (labyrinth) | Maze observatory where generation algorithms race solvers side by side | [Open](https://samincollection3.netlify.app/labyrinth/) |
+| **Nebula Tilt** (pinball) | Playable neon-cosmos pinball table with real flipper physics | [Open](https://samincollection3.netlify.app/pinball/) |
+| **Sandfall** (sandfall) | Falling-sand alchemist's terrarium: fire, water, oil, plant, acid | [Open](https://samincollection3.netlify.app/sandfall/) |
+| **Voxel Atelier** (voxel-atelier) | Isometric voxel sculpting studio where cubes rain into place | [Open](https://samincollection3.netlify.app/voxel-atelier/) |
+| **Noir Terminal** (noir-terminal) | CRT terminal that types branching hardboiled detective fiction | [Open](https://samincollection3.netlify.app/noir-terminal/) |
+| **Weaver** (wfc-weaver) | Watch wave-function-collapse resolve a tilemap cell by cell | [Open](https://samincollection3.netlify.app/wfc-weaver/) |
+| **Wordsmith** (wordsmith) | Generative poetry atelier that composes and typesets original verse | [Open](https://samincollection3.netlify.app/wordsmith/) |
+| **Zen Rake** (zen-rake) | Karesansui garden: rake grooves into fine sand around mossy stones | [Open](https://samincollection3.netlify.app/zen-rake/) |
+| **Stillwater** (koi-pond) | Serene overhead koi pond; fish follow your cursor and nibble food | [Open](https://samincollection3.netlify.app/koi-pond/) |
+| **Moth & Lamp** (moth-lamp) | Moths spiralling toward glowing lamps in a phototaxis nocturne | [Open](https://samincollection3.netlify.app/moth-lamp/) |
+| **Paper Garden** (paper-garden) | Origami birds fold themselves together and glide through a papercraft garden | [Open](https://samincollection3.netlify.app/paper-garden/) |
+| **Arcana** (arcana) | Three-card tarot spread where every face is unique procedural sigil-art | [Open](https://samincollection3.netlify.app/arcana/) |
+
+> **View all 57 demos with search, filtering, and live thumbnails:** [samincollection3.netlify.app](https://samincollection3.netlify.app) — Each demo is a single HTML file with no external dependencies, showcasing creative coding across generative art, simulation, physics, sound, and interactive experiences.
 
 ---
 
