@@ -139,7 +139,7 @@ Linux, x86 Real Mode, Computer Architecture, WebAssembly, v86 Virtualization, Gi
 [GitHub](https://github.com/Saminsami73/SSX-Silicon-1_-_A-CPU-that-runs-inside-Google-Sheets) · [DOI: 10.5281/zenodo.23389114](https://doi.org/10.5281/zenodo.23389114)
 
 **SaminOS DNA** 512-byte bare-metal x86 real-mode operating system mapped into a 2,048 base-pair synthetic DNA sequence using 2-bit quaternary encoding; includes real-time clock decoding and 19 molecular restriction enzyme cleavage sites.  
-[GitHub](https://github.com/Saminsami73/SaminOS_DNA) · [DOI: 10.5281/zenodo.23554876](https://doi.org/10.5281/zenodo.23554876)
+[Demo](https://saminosdna.netlify.app) · [GitHub](https://github.com/Saminsami73/SaminOS_DNA) · [DOI: 10.5281/zenodo.23554876](https://doi.org/10.5281/zenodo.23554876)
 
 ### Flagship SaaS & Intelligence Platforms
 
