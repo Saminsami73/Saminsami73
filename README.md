@@ -35,13 +35,11 @@ I work across the stack from bare-metal x86 operating systems to production SaaS
 
 | Milestone | Year | Independent Verification |
 |-----------|------|--------------------------|
-| **First public repository** (`Saminsami73.github.io`) | **Oct 26, 2018** | [GitHub repo](https://github.com/Saminsami73/Saminsami73.github.io) — "My first website" |
-| Profile created (user ID 44469895) | **2018** | [GitHub profile](https://github.com/Saminsami73) — account age visible on profile |
+| **First public repository** (`Saminsami73.github.io`) | **Oct 26, 2018** | [GitHub repo](https://github.com/Saminsami73/Saminsami73.github.io) "My first website" |
+| Profile created (user ID 44469895) | **2018** | [GitHub profile](https://github.com/Saminsami73) account age visible on profile |
 | Founded WeDevelop (Lead Architect) | 2020 | [GitHub](https://github.com/Saminsami73/wedevelop), [LinkedIn](https://linkedin.com/in/samin-sami134569), company records |
-| AI Engineering Intern — FlyRank AI | 2026 | [LinkedIn employment record](https://linkedin.com/in/samin-sami134569) |
-| B.Sc. Computer Science & Engineering — DIU | Present | University enrollment |
-
-> **Career start verification:** The 2018 date is not self-attested. It comes from GitHub's public record: the creation timestamp of `Saminsami73.github.io` (Oct 26, 2018) and the account creation date visible on the profile. Anyone can verify this directly at [github.com/Saminsami73](https://github.com/Saminsami73).
+| AI Engineering Intern at FlyRank AI | 2026 | [LinkedIn employment record](https://linkedin.com/in/samin-sami134569) |
+| B.Sc. Computer Science & Engineering at DIU | Present | University enrollment |
 
 ---
 
